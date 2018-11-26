@@ -8,8 +8,14 @@ O projeto contempla a conversão de números do sistema romano, para números do
 Classe: RomanNumeralsConverterTest.java
 * **@BeforeClass testConversionTable** Verifica se a tabela de conversão de dados romanos para decimal é sincera. 
 * **@Before createConverter** Prepara a classe converter para cada teste a ser realizado.
-* C
-
+* **@Test testNumberI** Verifica se é possível converter o número 1.
+* **@Test testNumberV** Verifica se é possível converter o número 5.
+* **@Test testNumberX** Verifica se é possível converter o número 10.
+* **@Test testNumberWithEqualsCharacters** Verifica se é possível converter um simbolo com 3 caracteres. EX: III
+* **@Test testNumberWithMultiplesSumsToConversion** Verifica se é possível converter um número que necessita de somas para realizar sua conversão.
+* **@Test testNumberI** Verifica se é possível converter o número 1
+* **@Test testNumberI** Verifica se é possível converter o número 1
+* **@Test testNumberI** Verifica se é possível converter o número 1
 
 
 
