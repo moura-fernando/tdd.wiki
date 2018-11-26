@@ -6,8 +6,8 @@ O projeto contempla a conversão de números do sistema romano, para números do
 
 ## O projeto foi iniciado com a criação dos seguintes testes:
 Classe: RomanNumeralsConverterTest.java
-* A
-* B
+* **@BeforeClass testConversionTable** Verifica se a tabela de conversão de dados romanos para decimal é sincera. 
+* **@Before createConverter** Prepara a classe converter para cada teste a ser realizado.
 * C
 
 
