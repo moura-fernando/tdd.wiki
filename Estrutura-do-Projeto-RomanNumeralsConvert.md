@@ -5,6 +5,7 @@
 O projeto contempla a conversão de números do sistema romano, para números do sistema decimal. 
 
 ## O projeto foi iniciado com a criação dos seguintes testes:
+Classe: RomanNumeralsConverterTest.java
 * A
 * B
 * C
