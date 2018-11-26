@@ -2,19 +2,19 @@
 
 ## A estrutura dos projetos está organizada da seguinte forma:
 
-## O projeto contempla a conversão de números do sistema romano, para números do sistema decimal. 
+O projeto contempla a conversão de números do sistema romano, para números do sistema decimal. 
 
-## Pacote **main** contém: 
+## Pacote main contém: 
 ### Classe: ConverterApplication.java 
             Utilizada para rodar a aplicação e receber os dados de entrada.
 
-## Pacote **main** contém: 
-### Classe: ConverterApplication.java 
-            Utilizada para rodar a aplicação e receber os dados de entrada.
+## Pacote model contém: 
+### Classe: LastNumbers.java
+            Esta classe, que contempla o padrão builder, auxilia no armazenamento e transferência dos dados de entrada para validação das regras do sistema de representação romana. 
 
-## Pacote **main** contém: 
-### Classe: ConverterApplication.java 
-            Utilizada para rodar a aplicação e receber os dados de entrada.
+## Pacote utils contém: 
+### Classe: RomanNumeralsConverter.java 
+            Esta classe utilitária contempla as regras de negócio do sistema de representação romana.  
 
 
 
