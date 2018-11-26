@@ -14,10 +14,10 @@ Classe: RomanNumeralsConverterTest.java
 * **@Test testNumberWithEqualsCharacters** Testa se é possível converter um simbolo com 3 caracteres. Ex: III
 * **@Test testNumberWithMultiplesSumsToConversion** Testa se é possível converter um número que necessita de somas para realizar sua conversão. Ex: XXXIII.
 * **@Test testNumberWithASubtractionToConversion** Testa se é possível converter um número que necessita de subtração para realizar sua conversão. Ex: IV.
-* **@Test testNumberWithSumsAndSubtractionToConversion** Testa se é possível converter um número que necessita de somas e subtrações para realizar sua conversão. Ex XXIV.
-* **@Test(expected=RuntimeException.class) testANonRomanLiteral** Testa o funcionamento de exceção se a entrada tiver um caractere não válido.
-* **@Test(expected=RuntimeException.class) testAMalFormedRepeatedRomanNumbers** Testa o funcionamento de exceção se a regra de que as letras I X C não podem se repetir mais de 3 vezes for violada.
-* **@Test(expected=RuntimeException.class) testAMalFormedRomanNumbers** Testa a regra 
+* **@Test testNumberWithSumsAndSubtractionToConversion** Testa se é possível converter um número que necessita de somas e subtrações para realizar sua conversão. Ex: XXIV.
+* **@Test(expected=RuntimeException.class) testANonRomanLiteral** Testa o funcionamento de exceção se a entrada tiver um caractere não válido. Ex: 'A'.
+* **@Test(expected=RuntimeException.class) testAMalFormedRepeatedRomanNumbers** Testa o funcionamento de exceção se a regra de que as letras I X C não podem se repetir mais de 3 vezes for violada. Ex: IIII.
+* **@Test(expected=RuntimeException.class) testAMalFormedRomanNumbers** Testa o funcionamento de exceção se a entrada possuir dois valores menores entre um maior. Ex: IVI.
 
 
 
