@@ -4,6 +4,14 @@
 
 O projeto contempla a conversão de números do sistema romano, para números do sistema decimal. 
 
+## O projeto foi iniciado com a criação dos seguintes testes:
+* A
+* B
+* C
+
+
+
+
 ## Pacote main contém: 
 ### Classe: ConverterApplication.java 
             Utilizada para rodar a aplicação e receber os dados de entrada.
